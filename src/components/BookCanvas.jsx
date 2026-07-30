@@ -126,9 +126,7 @@ const BookCanvas = ({ active, setActive }) => {
                 Happy Birthday once again, Garvi ..! 🥳🎉
               </article>
 
-              <article style={{ marginBottom: "10px" }}>
-                – Your Special Someone 💝
-              </article>
+             
             </div>
             <div className="card2-decoration"></div> {/* Decoration */}
             <div className="corner-ribbon top-left">
@@ -165,7 +163,7 @@ const BookCanvas = ({ active, setActive }) => {
             </div>
             <div className="corner-ribbon bottom-right"></div>
             <div className="confetti-dots"></div>
-            <p className="signature">Your Best Friend, Rexon</p>
+            <p className="signature">– Your Friend, Rohit 💝</p>
           </div>
         </div>
       </div>
